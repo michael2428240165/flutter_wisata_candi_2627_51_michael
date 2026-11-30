@@ -42,7 +42,7 @@ class ItemCard extends StatelessWidget {
           candi.type,
           style: TextStyle(fontSize: 12),
             ),
-          )     ,
+          ),
         ],
       ),
     );
